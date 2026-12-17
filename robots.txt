@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://georgewu777-star.github.io/steven-third-life/sitemap.xml
