@@ -195,8 +195,15 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .qr-card{text-align:center}
 .qr-card img{width:min(260px,78vw);height:auto;display:block;margin:6px auto 12px;border-radius:14px;background:#fff;padding:10px;border:1px solid var(--line)}
 .qr-card .scan{font-weight:900;font-family:"Noto Serif TC",serif;font-size:1.12rem;color:var(--ink);margin:0 0 4px}
-.msg-template{background:var(--teal-soft);border-radius:12px;padding:14px 18px;margin:14px 0 0}
-.msg-template p{margin:0;color:var(--ink);font-size:.95rem}
+.msg-template{background:var(--teal-soft);border-radius:12px;padding:16px 18px;margin:14px 0 0}
+.msg-template p{margin:0 0 10px;color:var(--ink);font-size:.95rem}
+.msg-template p:last-child{margin-bottom:0}
+.msg-template .msg-label{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);margin-bottom:6px}
+.msg-template .msg-subject{font-weight:700;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.msg-template .msg-subject b,.msg-template .msg-body b{color:var(--rust)}
+.msg-actions{margin-top:16px}
+.msg-actions .btn{padding:10px 20px}
+.msg-note{font-size:.88rem;margin:10px 0 0!important}
 .check-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .check-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
 .check-card h3{margin:0 0 12px}
@@ -454,9 +461,20 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
     <div class="contact-grid">
       <div class="contact-card">
         <h3>Email</h3>
-        <p>寫信給我，簡單說說你想去的地方、時間與步調偏好就好。</p>
+        <p>歡迎志同道合的朋友，也歡迎剛起步的旅行初學者——不用有豐富經驗，只要對旅行有好奇、有想去的地方，就歡迎來聊聊。我們可以先交流想法，步調合適，再一起出發。</p>
         <p class="mail"><a href="mailto:jychou7@hotmail.com">jychou7@hotmail.com</a></p>
-        <div class="msg-template"><p>參考開場：「繼武你好，我在網站上看到你的旅行紀錄，想和你交流＿＿＿的路線／一起自由行的想法。」</p></div>
+        <div class="msg-template" aria-label="參考開場範本">
+          <p class="msg-label">參考開場（填入空格即可）</p>
+          <p class="msg-subject"><b>主旨：</b>想和繼武交流＿＿＿路線／一起自由行</p>
+          <p class="msg-body"><b>內文：</b><br />繼武你好，我是＿＿＿（名字／稱呼），我在網站上看到你的旅行紀錄，很喜歡你＿＿＿（例如：慢慢走、不趕行程／山海健行／自由行）的分享。</p>
+          <p class="msg-body">我目前是＿＿＿（旅行初學者／也喜歡自由行／想找同行夥伴），想和你交流＿＿＿的路線，也想聊聊一起自由行的想法。</p>
+          <p class="msg-body">我想去的地方／時間大概是＿＿＿，我的步調偏好是＿＿＿（例如：慢遊、健行、騎車、參團＋自由行）。</p>
+          <p class="msg-body">期待你的回覆，謝謝！</p>
+        </div>
+        <div class="msg-actions">
+          <a class="btn btn-solid" href="mailto:jychou7@hotmail.com?subject=%E6%83%B3%E5%92%8C%E7%B9%BC%E6%AD%A6%E4%BA%A4%E6%B5%81%EF%BC%BF%EF%BC%BF%EF%BC%BF%E8%B7%AF%E7%B7%9A%EF%BC%8F%E4%B8%80%E8%B5%B7%E8%87%AA%E7%94%B1%E8%A1%8C&amp;body=%E7%B9%BC%E6%AD%A6%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E5%90%8D%E5%AD%97%EF%BC%8F%E7%A8%B1%E5%91%BC%EF%BC%89%EF%BC%8C%E6%88%91%E5%9C%A8%E7%B6%B2%E7%AB%99%E4%B8%8A%E7%9C%8B%E5%88%B0%E4%BD%A0%E7%9A%84%E6%97%85%E8%A1%8C%E7%B4%80%E9%8C%84%EF%BC%8C%E5%BE%88%E5%96%9C%E6%AD%A1%E4%BD%A0%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%9A%E6%85%A2%E6%85%A2%E8%B5%B0%E3%80%81%E4%B8%8D%E8%B6%95%E8%A1%8C%E7%A8%8B%EF%BC%8F%E5%B1%B1%E6%B5%B7%E5%81%A5%E8%A1%8C%EF%BC%8F%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%89%E7%9A%84%E5%88%86%E4%BA%AB%E3%80%82%0A%0A%E6%88%91%E7%9B%AE%E5%89%8D%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E6%97%85%E8%A1%8C%E5%88%9D%E5%AD%B8%E8%80%85%EF%BC%8F%E4%B9%9F%E5%96%9C%E6%AD%A1%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%8F%E6%83%B3%E6%89%BE%E5%90%8C%E8%A1%8C%E5%A4%A5%E4%BC%B4%EF%BC%89%EF%BC%8C%E6%83%B3%E5%92%8C%E4%BD%A0%E4%BA%A4%E6%B5%81%EF%BC%BF%EF%BC%BF%EF%BC%BF%E7%9A%84%E8%B7%AF%E7%B7%9A%EF%BC%8C%E4%B9%9F%E6%83%B3%E8%81%8A%E8%81%8A%E4%B8%80%E8%B5%B7%E8%87%AA%E7%94%B1%E8%A1%8C%E7%9A%84%E6%83%B3%E6%B3%95%E3%80%82%0A%0A%E6%88%91%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%B0%E6%96%B9%EF%BC%8F%E6%99%82%E9%96%93%E5%A4%A7%E6%A6%82%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%8C%E6%88%91%E7%9A%84%E6%AD%A5%E8%AA%BF%E5%81%8F%E5%A5%BD%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%9A%E6%85%A2%E9%81%8A%E3%80%81%E5%81%A5%E8%A1%8C%E3%80%81%E9%A8%8E%E8%BB%8A%E3%80%81%E5%8F%83%E5%9C%98%EF%BC%8B%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%89%E3%80%82%0A%0A%E6%9C%9F%E5%BE%85%E4%BD%A0%E7%9A%84%E5%9B%9E%E8%A6%86%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">用這個範本寫信</a>
+          <p class="msg-note">點按後會開啟你的郵件 App，主旨與內文已先填好，補上空格就能寄出；也可以用 LINE 傳同樣的開場。</p>
+        </div>
       </div>
       <div class="contact-card qr-card">
         <h3>LINE</h3>
