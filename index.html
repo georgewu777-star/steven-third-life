@@ -204,6 +204,34 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .msg-actions{margin-top:16px}
 .msg-actions .btn{padding:10px 20px}
 .msg-note{font-size:.88rem;margin:10px 0 0!important}
+/* checkbox letter builder */
+.letter-builder{margin-top:18px}
+.builder-intro{color:var(--ink)!important;background:var(--teal-soft);border-radius:12px;padding:14px 16px;margin:0 0 6px!important}
+.builder-intro strong{color:var(--teal)}
+.letter-builder fieldset{border:none;margin:0;padding:16px 0 2px}
+.letter-builder legend{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);font-size:1.02rem;padding:0;margin-bottom:10px}
+.letter-builder legend .multi{font-family:"Noto Sans TC",sans-serif;font-weight:500;color:var(--muted);font-size:.82rem;margin-left:6px}
+.step{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--rust);color:#fff;font-family:"Noto Sans TC",sans-serif;font-size:.82rem;font-weight:900;margin-right:8px;vertical-align:2px}
+.name-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:16px}
+.name-row label{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);font-size:1.02rem}
+.name-row input{font:inherit;font-size:1rem;font-weight:700;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:8px 14px;width:9em;min-height:44px}
+.name-row input:focus,.extra-row input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.name-hint{color:var(--muted);font-size:.86rem}
+.pick-grid{display:flex;flex-wrap:wrap;gap:8px}
+.pick{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 15px 8px 12px;min-height:44px;cursor:pointer;font-weight:500;font-size:.95rem}
+.pick input{width:19px;height:19px;margin:0;accent-color:var(--teal);flex:none;cursor:pointer}
+.pick:has(input:checked){background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.pick:has(input:checked) input{accent-color:#fff}
+.pick:has(input:focus-visible){outline:2px solid var(--rust);outline-offset:2px}
+@media (prefers-color-scheme:dark){.pick:has(input:checked){color:#0b1714}.pick:has(input:checked) input{accent-color:#0b1714}.step{color:#fff}}
+.extra-row{padding-top:16px}
+.extra-row label{display:block;font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);font-size:1.02rem;margin-bottom:10px}
+.extra-row input{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;width:100%;min-height:44px}
+.letter-preview{margin-top:20px}
+.letter-preview .msg-body{white-space:pre-line}
+.letter-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.letter-actions .msg-note{flex-basis:100%}
+.reset-letter{background:none;border:none;color:var(--muted);text-decoration:underline;padding:8px 4px;font-size:.9rem}
 .check-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .check-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
 .check-card h3{margin:0 0 12px}
@@ -463,17 +491,99 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
         <h3>Email</h3>
         <p>歡迎志同道合的朋友，也歡迎剛起步的旅行初學者——不用有豐富經驗，只要對旅行有好奇、有想去的地方，就歡迎來聊聊。我們可以先交流想法，步調合適，再一起出發。</p>
         <p class="mail"><a href="mailto:jychou7@hotmail.com">jychou7@hotmail.com</a></p>
-        <div class="msg-template" aria-label="參考開場範本">
-          <p class="msg-label">參考開場（填入空格即可）</p>
-          <p class="msg-subject"><b>主旨：</b>想和繼武交流＿＿＿路線／一起自由行</p>
-          <p class="msg-body"><b>內文：</b><br />繼武你好，我是＿＿＿（名字／稱呼），我在網站上看到你的旅行紀錄，很喜歡你＿＿＿（例如：慢慢走、不趕行程／山海健行／自由行）的分享。</p>
-          <p class="msg-body">我目前是＿＿＿（旅行初學者／也喜歡自由行／想找同行夥伴），想和你交流＿＿＿的路線，也想聊聊一起自由行的想法。</p>
-          <p class="msg-body">我想去的地方／時間大概是＿＿＿，我的步調偏好是＿＿＿（例如：慢遊、健行、騎車、參團＋自由行）。</p>
-          <p class="msg-body">期待你的回覆，謝謝！</p>
-        </div>
-        <div class="msg-actions">
-          <a class="btn btn-solid" href="mailto:jychou7@hotmail.com?subject=%E6%83%B3%E5%92%8C%E7%B9%BC%E6%AD%A6%E4%BA%A4%E6%B5%81%EF%BC%BF%EF%BC%BF%EF%BC%BF%E8%B7%AF%E7%B7%9A%EF%BC%8F%E4%B8%80%E8%B5%B7%E8%87%AA%E7%94%B1%E8%A1%8C&amp;body=%E7%B9%BC%E6%AD%A6%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E5%90%8D%E5%AD%97%EF%BC%8F%E7%A8%B1%E5%91%BC%EF%BC%89%EF%BC%8C%E6%88%91%E5%9C%A8%E7%B6%B2%E7%AB%99%E4%B8%8A%E7%9C%8B%E5%88%B0%E4%BD%A0%E7%9A%84%E6%97%85%E8%A1%8C%E7%B4%80%E9%8C%84%EF%BC%8C%E5%BE%88%E5%96%9C%E6%AD%A1%E4%BD%A0%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%9A%E6%85%A2%E6%85%A2%E8%B5%B0%E3%80%81%E4%B8%8D%E8%B6%95%E8%A1%8C%E7%A8%8B%EF%BC%8F%E5%B1%B1%E6%B5%B7%E5%81%A5%E8%A1%8C%EF%BC%8F%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%89%E7%9A%84%E5%88%86%E4%BA%AB%E3%80%82%0A%0A%E6%88%91%E7%9B%AE%E5%89%8D%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E6%97%85%E8%A1%8C%E5%88%9D%E5%AD%B8%E8%80%85%EF%BC%8F%E4%B9%9F%E5%96%9C%E6%AD%A1%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%8F%E6%83%B3%E6%89%BE%E5%90%8C%E8%A1%8C%E5%A4%A5%E4%BC%B4%EF%BC%89%EF%BC%8C%E6%83%B3%E5%92%8C%E4%BD%A0%E4%BA%A4%E6%B5%81%EF%BC%BF%EF%BC%BF%EF%BC%BF%E7%9A%84%E8%B7%AF%E7%B7%9A%EF%BC%8C%E4%B9%9F%E6%83%B3%E8%81%8A%E8%81%8A%E4%B8%80%E8%B5%B7%E8%87%AA%E7%94%B1%E8%A1%8C%E7%9A%84%E6%83%B3%E6%B3%95%E3%80%82%0A%0A%E6%88%91%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%B0%E6%96%B9%EF%BC%8F%E6%99%82%E9%96%93%E5%A4%A7%E6%A6%82%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%8C%E6%88%91%E7%9A%84%E6%AD%A5%E8%AA%BF%E5%81%8F%E5%A5%BD%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%BF%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%9A%E6%85%A2%E9%81%8A%E3%80%81%E5%81%A5%E8%A1%8C%E3%80%81%E9%A8%8E%E8%BB%8A%E3%80%81%E5%8F%83%E5%9C%98%EF%BC%8B%E8%87%AA%E7%94%B1%E8%A1%8C%EF%BC%89%E3%80%82%0A%0A%E6%9C%9F%E5%BE%85%E4%BD%A0%E7%9A%84%E5%9B%9E%E8%A6%86%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">用這個範本寫信</a>
-          <p class="msg-note">點按後會開啟你的郵件 App，主旨與內文已先填好，補上空格就能寄出；也可以用 LINE 傳同樣的開場。</p>
+        <div class="letter-builder" id="letterBuilder">
+          <p class="builder-intro"><strong>不用一個一個打字，勾一勾就好。</strong>下面已先勾好一個範例，把勾選改成你的想法，信件會自動產生，勾完按寄出即可。</p>
+          <div class="name-row">
+            <label for="senderName"><span class="step">1</span>我是</label>
+            <input id="senderName" type="text" value="小明" maxlength="20" autocomplete="name" />
+            <span class="name-hint">改成你的名字／稱呼</span>
+          </div>
+          <fieldset>
+            <legend><span class="step">2</span>我目前是<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="identity" value="旅行初學者" checked />旅行初學者</label>
+              <label class="pick"><input type="checkbox" name="identity" value="想找同行夥伴" checked />想找同行夥伴</label>
+              <label class="pick"><input type="checkbox" name="identity" value="也喜歡自由行" />也喜歡自由行</label>
+              <label class="pick"><input type="checkbox" name="identity" value="喜歡獨旅，想交流經驗" />喜歡獨旅，想交流經驗</label>
+              <label class="pick"><input type="checkbox" name="identity" value="第三人生同好" />第三人生同好</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">3</span>很喜歡你的分享<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="liked" value="慢慢走、不趕行程" checked />慢慢走、不趕行程</label>
+              <label class="pick"><input type="checkbox" name="liked" value="山海健行" />山海健行</label>
+              <label class="pick"><input type="checkbox" name="liked" value="自由行紀錄" />自由行紀錄</label>
+              <label class="pick"><input type="checkbox" name="liked" value="單車環島" />單車環島</label>
+              <label class="pick"><input type="checkbox" name="liked" value="離島探索" />離島探索</label>
+              <label class="pick"><input type="checkbox" name="liked" value="第三人生的想法" />第三人生的想法</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">4</span>想和你交流的路線<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="route" value="國內" checked />國內</label>
+              <label class="pick"><input type="checkbox" name="route" value="國外" />國外</label>
+              <label class="pick"><input type="checkbox" name="route" value="花東行" checked />花東行</label>
+              <label class="pick"><input type="checkbox" name="route" value="山海健行" />山海健行</label>
+              <label class="pick"><input type="checkbox" name="route" value="離島" />離島</label>
+              <label class="pick"><input type="checkbox" name="route" value="單車騎行" />單車騎行</label>
+              <label class="pick"><input type="checkbox" name="route" value="歐洲自由行" />歐洲自由行</label>
+              <label class="pick"><input type="checkbox" name="route" value="中國大陸旅行" />中國大陸旅行</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">5</span>我想去的地方是<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="place" value="台東阿朗壹古道" checked />台東阿朗壹古道</label>
+              <label class="pick"><input type="checkbox" name="place" value="花東縱谷" />花東縱谷</label>
+              <label class="pick"><input type="checkbox" name="place" value="綠島" />綠島</label>
+              <label class="pick"><input type="checkbox" name="place" value="馬祖" />馬祖</label>
+              <label class="pick"><input type="checkbox" name="place" value="金門" />金門</label>
+              <label class="pick"><input type="checkbox" name="place" value="台灣山林步道" />台灣山林步道</label>
+              <label class="pick"><input type="checkbox" name="place" value="義大利" />義大利</label>
+              <label class="pick"><input type="checkbox" name="place" value="奧地利・捷克" />奧地利・捷克</label>
+              <label class="pick"><input type="checkbox" name="place" value="還沒決定，想先聽你的建議" />還沒決定，想先聽你的建議</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">6</span>時間大概是<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="time" value="明年二月" checked />明年二月</label>
+              <label class="pick"><input type="checkbox" name="time" value="明年上半年" />明年上半年</label>
+              <label class="pick"><input type="checkbox" name="time" value="明年下半年" />明年下半年</label>
+              <label class="pick"><input type="checkbox" name="time" value="最近幾個月" />最近幾個月</label>
+              <label class="pick"><input type="checkbox" name="time" value="時間很彈性" />時間很彈性</label>
+              <label class="pick"><input type="checkbox" name="time" value="還沒決定" />還沒決定</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">7</span>步調偏好是<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="pace" value="自由行" checked />自由行</label>
+              <label class="pick"><input type="checkbox" name="pace" value="慢遊不趕行程" />慢遊不趕行程</label>
+              <label class="pick"><input type="checkbox" name="pace" value="健行" />健行</label>
+              <label class="pick"><input type="checkbox" name="pace" value="騎車" />騎車</label>
+              <label class="pick"><input type="checkbox" name="pace" value="參團＋自由行" />參團＋自由行</label>
+              <label class="pick"><input type="checkbox" name="pace" value="住青旅／民宿" />住青旅／民宿</label>
+              <label class="pick"><input type="checkbox" name="pace" value="在地美食體驗" />在地美食體驗</label>
+            </div>
+          </fieldset>
+          <div class="extra-row">
+            <label for="extraLine"><span class="step">8</span>還想補一句（可不填）</label>
+            <input id="extraLine" type="text" maxlength="80" placeholder="例如：我住新竹，假日也常去爬山" />
+          </div>
+          <div class="msg-template letter-preview" aria-live="polite">
+            <p class="msg-label">自動產生的信件</p>
+            <p class="msg-subject"><b>主旨：</b><span id="letterSubject"></span></p>
+            <p class="msg-body" id="letterBody"></p>
+          </div>
+          <div class="msg-actions letter-actions">
+            <a class="btn btn-solid" id="sendLetter" href="mailto:jychou7@hotmail.com">用這封信寄出</a>
+            <button class="btn btn-ghost" id="copyLetter" type="button">複製信件（貼到 LINE）</button>
+            <button class="reset-letter" id="resetLetter" type="button">回到範例勾選</button>
+            <p class="msg-note" id="copyNote">點「用這封信寄出」會開啟你的郵件 App，主旨與內文都已填好，按寄出即可；想用 LINE 傳，就先複製信件，再貼到 LINE。</p>
+          </div>
         </div>
       </div>
       <div class="contact-card qr-card">
@@ -730,6 +840,82 @@ document.getElementById("searchForm").addEventListener("submit",function(e){
 });
 moreBtn.addEventListener("click",function(){state.shown+=24;render();});
 render();
+/* 勾選式信件產生器：勾選即時組成主旨與內文 */
+(function(){
+  var builder=document.getElementById("letterBuilder");
+  if(!builder)return;
+  var nameInput=document.getElementById("senderName");
+  var extraInput=document.getElementById("extraLine");
+  var subjectEl=document.getElementById("letterSubject");
+  var bodyEl=document.getElementById("letterBody");
+  var sendLink=document.getElementById("sendLetter");
+  var copyBtn=document.getElementById("copyLetter");
+  var copyNote=document.getElementById("copyNote");
+  var defaultNote=copyNote.textContent;
+  function picked(name){
+    var values=[];
+    builder.querySelectorAll('input[name="'+name+'"]:checked').forEach(function(box){values.push(box.value);});
+    return values;
+  }
+  function join(values){return values.join("、");}
+  function buildLetter(){
+    var name=nameInput.value.trim()||"＿＿＿";
+    var identity=picked("identity"),liked=picked("liked"),route=picked("route"),
+        place=picked("place"),time=picked("time"),pace=picked("pace");
+    var subject=route.length
+      ?"想和繼武交流"+join(route)+"路線／一起自由行"
+      :"想和繼武交流旅行路線／一起自由行";
+    var paragraphs=[];
+    paragraphs.push("繼武你好，我是"+name+"，我在網站上看到你的旅行紀錄，"
+      +(liked.length?"很喜歡你「"+join(liked)+"」的分享。":"很喜歡你的分享。"));
+    paragraphs.push((identity.length?"我是"+join(identity)+"，":"")
+      +(route.length?"想和你交流"+join(route)+"的路線，也想聊聊一起自由行的想法。"
+                    :"想和你交流旅行路線，也想聊聊一起自由行的想法。"));
+    var clauses=[];
+    if(place.length)clauses.push("我想去的地方是"+join(place));
+    if(time.length)clauses.push("時間大概是"+join(time));
+    if(pace.length)clauses.push("步調偏好是"+join(pace));
+    if(clauses.length)paragraphs.push(clauses.join("，")+"。");
+    var extra=extraInput.value.trim();
+    if(extra)paragraphs.push(extra.replace(/。$/,"")+"。");
+    paragraphs.push("期待你的回覆，謝謝！");
+    var body=paragraphs.join("\n\n");
+    subjectEl.textContent=subject;
+    bodyEl.textContent=body;
+    sendLink.href="mailto:jychou7@hotmail.com?subject="+encodeURIComponent(subject)
+      +"&body="+encodeURIComponent(body);
+    return {subject:subject,body:body};
+  }
+  builder.addEventListener("change",buildLetter);
+  nameInput.addEventListener("input",buildLetter);
+  extraInput.addEventListener("input",buildLetter);
+  copyBtn.addEventListener("click",function(){
+    var letter=buildLetter();
+    var text="主旨："+letter.subject+"\n\n"+letter.body;
+    function done(){
+      copyBtn.textContent="已複製，去 LINE 貼上吧";
+      copyNote.textContent="信件已複製，開啟 LINE 貼上就能傳給繼武。";
+      setTimeout(function(){copyBtn.textContent="複製信件（貼到 LINE）";copyNote.textContent=defaultNote;},4000);
+    }
+    function fallback(){
+      var area=document.createElement("textarea");
+      area.value=text;area.style.position="fixed";area.style.opacity="0";
+      document.body.appendChild(area);area.select();
+      try{document.execCommand("copy");done();}
+      catch(e){copyNote.textContent="複製沒有成功，請長按上方信件內容手動複製。";}
+      document.body.removeChild(area);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,fallback);
+    }else{fallback();}
+  });
+  document.getElementById("resetLetter").addEventListener("click",function(){
+    builder.querySelectorAll('input[type="checkbox"]').forEach(function(box){box.checked=box.defaultChecked;});
+    nameInput.value="小明";extraInput.value="";
+    buildLetter();
+  });
+  buildLetter();
+})();
 </script>
 </body>
 </html>
