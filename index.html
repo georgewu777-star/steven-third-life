@@ -492,7 +492,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
         <p>歡迎志同道合的朋友，也歡迎剛起步的旅行初學者——不用有豐富經驗，只要對旅行有好奇、有想去的地方，就歡迎來聊聊。我們可以先交流想法，步調合適，再一起出發。</p>
         <p class="mail"><a href="mailto:jychou7@hotmail.com">jychou7@hotmail.com</a></p>
         <div class="letter-builder" id="letterBuilder">
-          <p class="builder-intro"><strong>不用一個一個打字，勾一勾就好。</strong>下面已先勾好一個範例，把勾選改成你的想法，信件會自動產生，勾完按寄出即可。</p>
+          <p class="builder-intro"><strong>不用一個一個打字，勾一勾就好。</strong>下面已先勾好一個範例，改成你的想法後，信件會自動產生——可以直接寄出，也可以複製貼到 LINE。主旨和內容都歡迎再依你的意思修改。</p>
           <div class="name-row">
             <label for="senderName"><span class="step">1</span>我是</label>
             <input id="senderName" type="text" value="小明" maxlength="20" autocomplete="name" />
@@ -503,7 +503,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
             <div class="pick-grid">
               <label class="pick"><input type="checkbox" name="identity" value="旅行初學者" checked />旅行初學者</label>
               <label class="pick"><input type="checkbox" name="identity" value="想找同行夥伴" checked />想找同行夥伴</label>
-              <label class="pick"><input type="checkbox" name="identity" value="也喜歡自由行" />也喜歡自由行</label>
+              <label class="pick"><input type="checkbox" name="identity" value="喜歡自由行" />喜歡自由行</label>
               <label class="pick"><input type="checkbox" name="identity" value="喜歡獨旅，想交流經驗" />喜歡獨旅，想交流經驗</label>
               <label class="pick"><input type="checkbox" name="identity" value="第三人生同好" />第三人生同好</label>
             </div>
@@ -520,61 +520,69 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
             </div>
           </fieldset>
           <fieldset>
-            <legend><span class="step">4</span>想和你交流的路線<span class="multi">可複選</span></legend>
+            <legend><span class="step">4</span>想交流的路線<span class="multi">可複選</span></legend>
             <div class="pick-grid">
-              <label class="pick"><input type="checkbox" name="route" value="國內" checked />國內</label>
+              <label class="pick"><input type="checkbox" name="route" value="花東" checked />花東</label>
+              <label class="pick"><input type="checkbox" name="route" value="國內" />國內</label>
               <label class="pick"><input type="checkbox" name="route" value="國外" />國外</label>
-              <label class="pick"><input type="checkbox" name="route" value="花東行" checked />花東行</label>
               <label class="pick"><input type="checkbox" name="route" value="山海健行" />山海健行</label>
               <label class="pick"><input type="checkbox" name="route" value="離島" />離島</label>
               <label class="pick"><input type="checkbox" name="route" value="單車騎行" />單車騎行</label>
-              <label class="pick"><input type="checkbox" name="route" value="歐洲自由行" />歐洲自由行</label>
-              <label class="pick"><input type="checkbox" name="route" value="中國大陸旅行" />中國大陸旅行</label>
+              <label class="pick"><input type="checkbox" name="route" value="歐洲" />歐洲</label>
+              <label class="pick"><input type="checkbox" name="route" value="中國大陸" />中國大陸</label>
             </div>
           </fieldset>
           <fieldset>
-            <legend><span class="step">5</span>我想去的地方是<span class="multi">可複選</span></legend>
+            <legend><span class="step">5</span>想聊聊的同行方式<span class="multi">可複選</span></legend>
+            <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="together" value="一起自由行" checked />一起自由行</label>
+              <label class="pick"><input type="checkbox" name="together" value="一起參團" />一起參團</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">6</span>想去的地方<span class="multi">可複選</span></legend>
             <div class="pick-grid">
               <label class="pick"><input type="checkbox" name="place" value="台東阿朗壹古道" checked />台東阿朗壹古道</label>
               <label class="pick"><input type="checkbox" name="place" value="花東縱谷" />花東縱谷</label>
+              <label class="pick"><input type="checkbox" name="place" value="東北角" />東北角</label>
+              <label class="pick"><input type="checkbox" name="place" value="墾丁" />墾丁</label>
+              <label class="pick"><input type="checkbox" name="place" value="台灣山林步道" />台灣山林步道</label>
               <label class="pick"><input type="checkbox" name="place" value="綠島" />綠島</label>
               <label class="pick"><input type="checkbox" name="place" value="馬祖" />馬祖</label>
               <label class="pick"><input type="checkbox" name="place" value="金門" />金門</label>
-              <label class="pick"><input type="checkbox" name="place" value="台灣山林步道" />台灣山林步道</label>
+              <label class="pick"><input type="checkbox" name="place" value="中國大陸" />中國大陸</label>
               <label class="pick"><input type="checkbox" name="place" value="義大利" />義大利</label>
               <label class="pick"><input type="checkbox" name="place" value="奧地利・捷克" />奧地利・捷克</label>
               <label class="pick"><input type="checkbox" name="place" value="還沒決定，想先聽你的建議" />還沒決定，想先聽你的建議</label>
             </div>
           </fieldset>
           <fieldset>
-            <legend><span class="step">6</span>時間大概是<span class="multi">可複選</span></legend>
+            <legend><span class="step">7</span>預計出發時間<span class="multi">可複選</span></legend>
             <div class="pick-grid">
+              <label class="pick"><input type="checkbox" name="time" value="最近幾個月" />最近幾個月</label>
               <label class="pick"><input type="checkbox" name="time" value="明年二月" checked />明年二月</label>
               <label class="pick"><input type="checkbox" name="time" value="明年上半年" />明年上半年</label>
               <label class="pick"><input type="checkbox" name="time" value="明年下半年" />明年下半年</label>
-              <label class="pick"><input type="checkbox" name="time" value="最近幾個月" />最近幾個月</label>
               <label class="pick"><input type="checkbox" name="time" value="時間很彈性" />時間很彈性</label>
               <label class="pick"><input type="checkbox" name="time" value="還沒決定" />還沒決定</label>
             </div>
           </fieldset>
           <fieldset>
-            <legend><span class="step">7</span>步調偏好是<span class="multi">可複選</span></legend>
+            <legend><span class="step">8</span>偏好的旅行步調<span class="multi">可複選，其他想法可寫在下一格</span></legend>
             <div class="pick-grid">
-              <label class="pick"><input type="checkbox" name="pace" value="自由行" checked />自由行</label>
-              <label class="pick"><input type="checkbox" name="pace" value="慢遊不趕行程" />慢遊不趕行程</label>
+              <label class="pick"><input type="checkbox" name="pace" value="慢遊不趕行程" checked />慢遊不趕行程</label>
+              <label class="pick"><input type="checkbox" name="pace" value="住青旅或特色民宿" />住青旅或特色民宿</label>
+              <label class="pick"><input type="checkbox" name="pace" value="在地美食體驗" />在地美食體驗</label>
               <label class="pick"><input type="checkbox" name="pace" value="健行" />健行</label>
               <label class="pick"><input type="checkbox" name="pace" value="騎車" />騎車</label>
-              <label class="pick"><input type="checkbox" name="pace" value="參團＋自由行" />參團＋自由行</label>
-              <label class="pick"><input type="checkbox" name="pace" value="住青旅／民宿" />住青旅／民宿</label>
-              <label class="pick"><input type="checkbox" name="pace" value="在地美食體驗" />在地美食體驗</label>
             </div>
           </fieldset>
           <div class="extra-row">
-            <label for="extraLine"><span class="step">8</span>還想補一句（可不填）</label>
+            <label for="extraLine"><span class="step">9</span>還想補一句（可不填）</label>
             <input id="extraLine" type="text" maxlength="80" placeholder="例如：我住新竹，假日也常去爬山" />
           </div>
           <div class="msg-template letter-preview" aria-live="polite">
-            <p class="msg-label">自動產生的信件</p>
+            <p class="msg-label">自動產生的信件（可直接複製貼上）</p>
             <p class="msg-subject"><b>主旨：</b><span id="letterSubject"></span></p>
             <p class="msg-body" id="letterBody"></p>
           </div>
@@ -858,26 +866,31 @@ render();
     return values;
   }
   function join(values){return values.join("、");}
+  function joinAlso(values){
+    if(values.length<2)return join(values);
+    return values.slice(0,-1).join("、")+"，也"+values[values.length-1];
+  }
   function buildLetter(){
     var name=nameInput.value.trim()||"＿＿＿";
     var identity=picked("identity"),liked=picked("liked"),route=picked("route"),
-        place=picked("place"),time=picked("time"),pace=picked("pace");
-    var subject=route.length
-      ?"想和繼武交流"+join(route)+"路線／一起自由行"
-      :"想和繼武交流旅行路線／一起自由行";
+        together=picked("together"),place=picked("place"),time=picked("time"),pace=picked("pace");
+    var subject=route.length===1
+      ?"想和繼武交流"+route[0]+"路線，聊聊一起同行"
+      :"想和繼武交流旅行路線，聊聊一起同行";
     var paragraphs=[];
-    paragraphs.push("繼武你好，我是"+name+"，我在網站上看到你的旅行紀錄，"
+    paragraphs.push("繼武你好：\n我是"+name+"，在網站上看到你的旅行紀錄，"
       +(liked.length?"很喜歡你「"+join(liked)+"」的分享。":"很喜歡你的分享。"));
-    paragraphs.push((identity.length?"我是"+join(identity)+"，":"")
-      +(route.length?"想和你交流"+join(route)+"的路線，也想聊聊一起自由行的想法。"
-                    :"想和你交流旅行路線，也想聊聊一起自由行的想法。"));
-    var clauses=[];
-    if(place.length)clauses.push("我想去的地方是"+join(place));
-    if(time.length)clauses.push("時間大概是"+join(time));
-    if(pace.length)clauses.push("步調偏好是"+join(pace));
-    if(clauses.length)paragraphs.push(clauses.join("，")+"。");
+    var intro=identity.length?"先自我介紹一下，我是"+joinAlso(identity)+"。":"";
+    var wish=(route.length?"這次主要想和你交流"+join(route)+"的路線":"這次主要想和你交流旅行路線")
+      +(together.length?"，也想聊聊"+join(together)+"的想法。":"，也想聊聊一起同行的想法。");
+    paragraphs.push(intro?intro+wish:wish);
+    var bullets=[];
+    if(place.length)bullets.push("● 想去的地方："+join(place));
+    if(time.length)bullets.push("● 預計出發時間："+join(time));
+    if(pace.length)bullets.push("● 偏好的旅行步調："+join(pace));
+    if(bullets.length)paragraphs.push(bullets.join("\n"));
     var extra=extraInput.value.trim();
-    if(extra)paragraphs.push(extra.replace(/。$/,"")+"。");
+    if(extra)paragraphs.push(/[。！？]$/.test(extra)?extra:extra+"。");
     paragraphs.push("期待你的回覆，謝謝！");
     var body=paragraphs.join("\n\n");
     subjectEl.textContent=subject;
