@@ -227,6 +227,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .extra-row{padding-top:16px}
 .extra-row label{display:block;font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);font-size:1.02rem;margin-bottom:10px}
 .extra-row input{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;width:100%;min-height:44px}
+.extra-hint{color:var(--muted);font-size:.86rem;margin:8px 0 0!important}
 .letter-preview{margin-top:20px}
 .letter-preview .msg-body{white-space:pre-line}
 .letter-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -489,7 +490,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
     <div class="contact-grid">
       <div class="contact-card">
         <h3>Email</h3>
-        <p>歡迎志同道合的朋友，也歡迎剛起步的旅行初學者——不用有豐富經驗，只要對旅行有好奇、有想去的地方，就歡迎來聊聊。我們可以先交流想法，步調合適，再一起出發。</p>
+        <p>歡迎志同道合的朋友，也歡迎自由行初學者——不用有豐富經驗，只要對旅行有好奇、有想去的地方，就歡迎來聊聊。我們可以先交流想法，步調合適，再一起出發。</p>
         <p class="mail"><a href="mailto:jychou7@hotmail.com">jychou7@hotmail.com</a></p>
         <div class="letter-builder" id="letterBuilder">
           <p class="builder-intro"><strong>不用一個一個打字，勾一勾就好。</strong>下面已先勾好一個範例，改成你的想法後，信件會自動產生——可以直接寄出，也可以複製貼到 LINE。主旨和內容都歡迎再依你的意思修改。</p>
@@ -501,7 +502,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
           <fieldset>
             <legend><span class="step">2</span>我目前是<span class="multi">可複選</span></legend>
             <div class="pick-grid">
-              <label class="pick"><input type="checkbox" name="identity" value="旅行初學者" checked />旅行初學者</label>
+              <label class="pick"><input type="checkbox" name="identity" value="自由行初學者" checked />自由行初學者</label>
               <label class="pick"><input type="checkbox" name="identity" value="想找同行夥伴" checked />想找同行夥伴</label>
               <label class="pick"><input type="checkbox" name="identity" value="喜歡自由行" />喜歡自由行</label>
               <label class="pick"><input type="checkbox" name="identity" value="喜歡獨旅，想交流經驗" />喜歡獨旅，想交流經驗</label>
@@ -579,7 +580,8 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
           </fieldset>
           <div class="extra-row">
             <label for="extraLine"><span class="step">9</span>還想補一句（可不填）</label>
-            <input id="extraLine" type="text" maxlength="80" placeholder="例如：我住新竹，假日也常去爬山" />
+            <input id="extraLine" type="text" maxlength="80" value="我住新竹，平日也常去爬山，還想要去登頂黃山" placeholder="例如：我住新竹，平日也常去爬山，還想要去登頂黃山" />
+            <p class="extra-hint">已先填好一句範例，可以直接用，也可以改成你的，或清空不填。</p>
           </div>
           <div class="msg-template letter-preview" aria-live="polite">
             <p class="msg-label">自動產生的信件（可直接複製貼上）</p>
@@ -924,7 +926,7 @@ render();
   });
   document.getElementById("resetLetter").addEventListener("click",function(){
     builder.querySelectorAll('input[type="checkbox"]').forEach(function(box){box.checked=box.defaultChecked;});
-    nameInput.value="小明";extraInput.value="";
+    nameInput.value="小明";extraInput.value="我住新竹，平日也常去爬山，還想要去登頂黃山";
     buildLetter();
   });
   buildLetter();
