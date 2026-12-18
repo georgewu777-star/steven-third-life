@@ -720,11 +720,8 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
         <h3>Email｜旅行交流</h3>
         <p>歡迎志同道合的朋友，也歡迎自由行初學者——不需要豐富經驗，只要對世界好奇、心中想探索的地方，都歡迎交流。</p>
         <p class="mail"><a href="mailto:jychou7@hotmail.com">jychou7@hotmail.com</a></p>
-        <div class="cta quick-contact">
-          <a class="btn btn-line" href="https://line.me/ti/p/YgUJk9x8AU" target="_blank" rel="noopener">加 LINE 好友</a>
-        </div>
         <div class="letter-builder" id="letterBuilder">
-          <p class="builder-intro"><strong>勾幾個選項就好</strong>（已預設範例），信件會自動產生——只改名字也可以直接寄出，或複製貼到 LINE。</p>
+          <p class="builder-intro"><strong>寫信勾幾個選項就好</strong>（已預設範例），信件會自動產生，可以直接寄出，或複製貼到 LINE。</p>
           <div class="name-row">
             <label for="senderName"><span class="step">1</span>我是</label>
             <input id="senderName" type="text" value="小明" maxlength="20" autocomplete="name" />
@@ -1166,14 +1163,20 @@ render();
   });
   buildLetter();
   /* Facebook 原文一律另開新分頁，讓本站留在原分頁，訪客看完能回來；
-     內建瀏覽器（如 LINE）常忽略 target="_blank"，故以 window.open 強制另開，
-     若被攔截則不攔截、交回連結本身的 target="_blank"。 */
+     內建瀏覽器（如 LINE）常忽略 target="_blank"，故以 window.open 強制另開。
+     注意：window.open 若帶 "noopener" 會回傳 null（即使開啟成功），
+     導致無法 preventDefault、連結本身的 target="_blank" 又開第二個視窗。
+     故不帶 noopener 開啟，成功後再切斷 opener 並攔截預設行為，只開一個；
+     若被瀏覽器攔截（回傳 null），則不攔截、交回連結本身的 target="_blank"。 */
   document.addEventListener("click",function(e){
     if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
     var a=e.target.closest?e.target.closest('a[href*="facebook.com"]'):null;
     if(!a)return;
-    var w=window.open(a.href,"_blank","noopener,noreferrer");
-    if(w)e.preventDefault();
+    var w=window.open(a.href,"_blank");
+    if(w){
+      try{w.opener=null;}catch(err){}
+      e.preventDefault();
+    }
   });
 })();
 </script>
