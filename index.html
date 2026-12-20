@@ -399,8 +399,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .xs-coop article{border:1px solid rgba(233,226,211,.45);border-radius:16px;padding:18px 20px}
 .xs-coop h3{margin:0 0 6px;font-size:1.08rem;color:#fff}
 .xs-coop p{margin:0;color:#d9e2d8;font-size:.93rem}
-.xs-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
-.xs-photos figure{margin:0;background:#fff;color:var(--ink);border-radius:16px;overflow:hidden}
+.xs-photos{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:14px}
+.xs-photos figure{margin:0;background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;grid-column:span 2}
+.xs-photos figure:nth-child(4),.xs-photos figure:nth-child(5){grid-column:span 3}
 .xs-photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 .xs-photos figcaption{padding:10px 14px 12px;font-size:.86rem;color:var(--muted);line-height:1.55}
 .xs-photos figcaption b{display:block;color:var(--ink);font-size:.98rem}
@@ -433,9 +434,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .xiangshan{padding:30px 22px 26px}
   .xs-routes,.xs-coop,.health-grid,.footer-grid{grid-template-columns:1fr}
   .xs-photos{grid-template-columns:1fr 1fr}
+  .xs-photos figure,.xs-photos figure:nth-child(4){grid-column:span 1}
+  .xs-photos figure:nth-child(5){grid-column:span 2}
   .anchor-alias{scroll-margin-top:64px}
 }
-@media (max-width:480px){.core-dirs,.xs-photos{grid-template-columns:1fr}}
+@media (max-width:480px){.core-dirs,.xs-photos{grid-template-columns:1fr}.xs-photos figure,.xs-photos figure:nth-child(4),.xs-photos figure:nth-child(5){grid-column:span 1}}
 </style>
 </head>
 <body>
@@ -654,20 +657,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     </div>
     <div class="xs-photos">
       <figure>
+        <picture><source type="image/webp" srcset="assets/img-a44111876b.webp" /><img src="assets/img-b8de00b4af.jpg" alt="金城湖賞鳥區湖畔，單車停在欄杆旁，湖面對岸是綠樹" width="960" height="640" loading="lazy" /></picture>
+        <figcaption><b>金城湖賞鳥區</b>Steven 踩點拍攝</figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/img-2ed0e45d85.webp" /><img src="assets/img-018c76c699.jpg" alt="那魯灣聚落旁的藍天橋拱橋跨過溪口，夕陽映在水面" width="960" height="640" loading="lazy" /></picture>
+        <figcaption><b>那魯灣聚落・藍天橋</b>Steven 踩點拍攝</figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/img-5e441487d9.webp" /><img src="assets/img-9dba04e0d1.jpg" alt="香山區朝山社區入口的帆船裝置藝術，船身有螃蟹與海浪彩繪，夕陽在旁" width="960" height="640" loading="lazy" /></picture>
+        <figcaption><b>香山區朝山社區</b>Steven 踩點拍攝</figcaption>
+      </figure>
+      <figure>
+        <picture><source type="image/webp" srcset="assets/img-2a7522c266.webp" /><img src="assets/img-e8460f8597.jpg" alt="香山濕地賞蟹步道在夕陽下彎向海面，天空與潮間帶映著粉紅晚霞" width="960" height="640" loading="lazy" /></picture>
+        <figcaption><b>香山濕地</b>Steven 踩點拍攝</figcaption>
+      </figure>
+      <figure>
         <picture><source type="image/webp" srcset="assets/img-e9aad8424f.webp" /><img src="assets/img-b89983987f.jpg" alt="香山車站木造站房全景，站前停著一排 YouBike" width="960" height="540" loading="lazy" /></picture>
         <figcaption><b>香山車站</b>照片：寺人孟子，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>，來源：<a href="https://commons.wikimedia.org/wiki/File:%E8%87%BA%E9%90%B5%E9%A6%99%E5%B1%B1%E8%BB%8A%E7%AB%99%E5%85%A8%E6%99%AF.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
-      </figure>
-      <figure>
-        <picture><source type="image/webp" srcset="assets/img-3e387f72cd.webp" /><img src="assets/img-6415bc73ff.jpg" alt="香山濕地退潮後的泥灘與水道，遠方有風力發電機" width="960" height="640" loading="lazy" /></picture>
-        <figcaption><b>香山濕地</b>照片：劉立綸，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>，來源：<a href="https://commons.wikimedia.org/wiki/File:555594007_%E9%A6%99%E5%B1%B1%E6%BA%BC%E5%9C%B0.01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
-      </figure>
-      <figure>
-        <picture><source type="image/webp" srcset="assets/img-7f17fbadad.webp" /><img src="assets/img-c07033266e.jpg" alt="海山漁港入口，棕櫚樹旁有「海山漁港」字樣的石牌" width="960" height="640" loading="lazy" /></picture>
-        <figcaption><b>海山漁港</b>照片：Taiwankengo，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>，來源：<a href="https://commons.wikimedia.org/wiki/File:2022_Haishan_Fishing_Port_i.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
-      </figure>
-      <figure>
-        <picture><source type="image/webp" srcset="assets/img-e1958f397c.webp" /><img src="assets/img-131bb00407.jpg" alt="南寮漁港水岸與藍白色圓頂建築，岸邊停著小船" width="960" height="640" loading="lazy" /></picture>
-        <figcaption><b>南寮漁港</b>照片：lienyuan lee，<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>，來源：<a href="https://commons.wikimedia.org/wiki/File:Nanliao_Fishing_Harbor_%E5%8D%97%E5%AF%AE%E6%BC%81%E6%B8%AF_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
       </figure>
     </div>
     <div class="xs-event">
