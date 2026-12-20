@@ -389,12 +389,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 /* 2026-12-20 首頁改版：四個核心方向、香山鐵道小旅行、健康生活、頁尾 */
 .core-dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
-.core-dir{display:block;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.core-dir{display:flex;flex-direction:column;height:100%;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
 .core-dir:nth-child(2){border-top-color:var(--rust)} .core-dir:nth-child(3){border-top-color:var(--gold-bright)} .core-dir:nth-child(4){border-top-color:var(--rust)}
 .core-dir .no{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--rust);font-size:.9rem;letter-spacing:.14em}
 .core-dir h3{margin:4px 0 6px;font-size:1.22rem}
-.core-dir p{margin:0;color:var(--muted);font-size:.93rem}
-.core-dir .go{display:inline-block;margin-top:10px;font-weight:700;color:var(--teal)}
+.core-dir p{margin:0 0 10px;color:var(--muted);font-size:.93rem;flex:1}
+.core-dir .go{display:inline-block;margin-top:auto;font-weight:700;color:var(--teal)}
 .xiangshan{background:var(--teal);color:#f3efe4;border-radius:24px;padding:40px 40px 34px;margin-top:52px;box-shadow:var(--shadow)}
 .xiangshan .xs-label{color:var(--gold-bright);font-weight:900;letter-spacing:.26em;font-size:.85rem;margin:0 0 8px}
 .xiangshan h2{font-size:clamp(1.8rem,3.8vw,2.6rem);font-weight:900;margin:0 0 8px;color:#fff}
@@ -612,7 +612,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <article class="chapter"><picture><source type="image/webp" srcset="assets/img-958188c7ff.webp 480w, assets/img-7e618ba4c5.webp 675w" sizes="(max-width:860px) 92vw, 340px" /><img src="assets/img-a51cf5a1d4.jpg" srcset="assets/img-a578185e2b.jpg 480w, assets/img-a51cf5a1d4.jpg 675w" sizes="(max-width:860px) 92vw, 340px" alt="阿爾山雪國風光，覆雪的林木與大地" loading="lazy" width="675" height="1200" decoding="async" /></picture><span class="when">2025 年 12 月・內蒙古</span><h3>阿爾山極寒之旅</h3>
         <p>烏蘭浩特一路向北，氣溫直落零下 20 度，潑水成冰、不凍河漂流、老火車站，最後以零下四十度的回憶封存，經蘇州、上海朱家角返程。</p>
         <a href="https://facebook.com/100003943040754/posts/pfbid09eWMvjT3jFGc2hjJU2L6W8Qsusjj3Q9fTVgFGyxW4kki1JS6JDkFmDXdwyoqSz9Hl/" target="_blank" rel="noopener noreferrer">告別阿爾山原文 →</a></article>
-      <article class="chapter chapter-plain"><span class="when">2026 年 5–8 月・離島</span><h3>金門、馬祖、綠島</h3>
+      <article class="chapter"><picture><source type="image/webp" srcset="assets/img-c57b28f2e7.webp 640w, assets/img-f81914498e.webp 822w" sizes="(max-width:860px) 92vw, 340px" /><img src="assets/img-cea944c8f6.jpg" srcset="assets/img-4936000131.jpg 640w, assets/img-cea944c8f6.jpg 822w" sizes="(max-width:860px) 92vw, 340px" alt="綠島藍洞清澈海水與岩壁" loading="lazy" width="822" height="720" decoding="async" /></picture><span class="when">2026 年 5–8 月・離島</span><h3>金門、馬祖、綠島</h3>
         <p>金門三天環騎大小金門並登大膽島，馬祖大坵島與梅花鹿不期而遇、東引國之北疆，綠島藍洞縱身一躍並為 AOW 潛水認證做準備。</p>
         <a href="#archive" data-filter-link="離島">看離島紀事 →</a></article>
       <article class="chapter"><picture><source type="image/webp" srcset="assets/img-ecb91a9163.webp 640w, assets/img-10fa4d9f67.webp 1067w" sizes="(max-width:860px) 92vw, 340px" /><img src="assets/img-b3fab76f6e.jpg" srcset="assets/img-7ec781c3b7.jpg 640w, assets/img-b3fab76f6e.jpg 1067w" sizes="(max-width:860px) 92vw, 340px" alt="賽里木湖畔草原與湖景前合影" loading="lazy" width="1067" height="600" decoding="async" /></picture><span class="when">2025 年 5 月・新疆北疆</span><h3>喀納斯與賽里木湖</h3>
