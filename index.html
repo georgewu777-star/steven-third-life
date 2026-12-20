@@ -265,6 +265,11 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .extra-row label{display:block;font-family:"Noto Serif TC",serif;font-weight:900;color:var(--teal);font-size:1.02rem;margin-bottom:10px}
 .extra-row input{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;width:100%;min-height:44px}
 .extra-hint{color:var(--muted);font-size:.86rem;margin:8px 0 0!important}
+.pick-hint{color:var(--muted);font-size:.88rem;margin:10px 0 0!important}
+.custom-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.custom-row label{font-weight:700;color:var(--teal);font-size:.92rem}
+.custom-row input{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;flex:1 1 220px;min-width:0;min-height:44px}
+.custom-row input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
 .letter-preview{margin-top:20px}
 .letter-preview .msg-body{white-space:pre-line}
 .letter-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -344,9 +349,13 @@ section>h2::after{content:"";display:block;width:56px;height:4px;border-radius:9
 .more-note{color:var(--muted);margin:18px 0 0}
 .more-note a{font-weight:700;text-decoration:none}
 .more-note a:hover{text-decoration:underline}
-.process{grid-column:1/-1;list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.process{grid-column:1/-1;list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .process li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:.94rem}
 .process strong{display:block;color:var(--teal);font-family:"Noto Serif TC",serif;margin-bottom:2px}
+.process li.process-cta{padding:0;border-color:var(--rust)}
+.process-cta a{display:block;height:100%;padding:14px 16px;color:inherit;text-decoration:none;border-radius:14px}
+.process-cta a:hover{background:var(--teal-soft)}
+.process-cta .go{display:block;margin-top:8px;font-weight:700;color:var(--rust)}
 .search-hint{color:var(--muted);font-size:.9rem;margin:-4px 0 16px}
 .about-grid .about-card:last-child{background:var(--teal-soft)}
 .faq details:nth-of-type(even){background:var(--teal-soft)}
@@ -617,10 +626,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   <section id="companions" class="companion-band" aria-label="旅伴交流">
     <div class="band-copy">
       <p class="band-label">旅伴交流</p>
-      <h2>想找同行夥伴，先聊聊就好</h2>
-      <p>旅行不只是看風景，更期待遇見志同道合的朋友。</p>
-      <p>歡迎交流旅行故事、分享喜歡的目的地。無論自由行、單車騎行或山林健行，都可以從聊天開始，看看是否有機會一起出發。</p>
-      <p class="band-interests"><strong>旅行興趣：</strong>自由行｜單車騎行｜山林健行｜深度旅行</p>
+      <h2>想去旅行，卻找不到同行的朋友？</h2>
+      <p>不論自由行或參加旅行團，都歡迎交流旅行計畫。先認識彼此，找到合拍的旅伴，再一起出發。旅行路上，期待遇見同好。</p>
+      <p class="band-interests"><strong>旅行興趣：</strong>自由行｜單車騎行｜山林健行｜深度旅行｜旅行團同行</p>
     </div>
     <div class="band-actions">
       <a class="btn btn-rust" href="#contact">寫信聊聊</a>
@@ -631,6 +639,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <li><strong>先線上聊聊</strong>旅行喜好、步調與期待，看看是否合拍。</li>
       <li><strong>費用各自負擔</strong>旅費原則上各自負擔，共同支出事先說清楚。</li>
       <li><strong>有緣再同行</strong>不急著決定行程，彼此合適，再一起規劃旅程。</li>
+      <li class="process-cta"><a href="#contact"><strong>尋找旅伴</strong>自由行或參加旅行團，都可以先聊聊。到聯絡交流勾選選項，就能自動產生一封信。<span class="go">到聯絡交流寫信 →</span></a></li>
     </ul>
   </section>
 
@@ -951,7 +960,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
               <label class="pick"><input type="checkbox" name="purpose" value="交流旅行心得" />交流旅行心得</label>
               <label class="pick"><input type="checkbox" name="purpose" value="喜歡獨旅，想交流經驗" />喜歡獨旅，想交流經驗</label>
               <label class="pick"><input type="checkbox" name="purpose" value="第三人生同好" />第三人生同好</label>
+              <label class="pick"><input type="checkbox" name="purpose" value="單人出發，節省旅宿" />單人出發，節省旅宿</label>
             </div>
+            <p class="pick-hint">例如：「預計明年 3/29 參加日本東北賞櫻團，希望找到同樣有興趣的旅伴。由於單人報名需補房差，若行程合適、彼此相處融洽，歡迎討論同房安排，一起節省住宿費用。」勾選後，信件會依你填的地方與時間自動帶入這段說明。</p>
           </fieldset>
           <fieldset>
             <legend><span class="step">3</span>想去的地方<span class="multi">可複選</span></legend>
@@ -963,6 +974,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
               <label class="pick"><input type="checkbox" name="place" value="中國大陸" />中國大陸</label>
               <label class="pick"><input type="checkbox" name="place" value="歐洲（奧捷・義大利）" />歐洲（奧捷・義大利）</label>
               <label class="pick"><input type="checkbox" name="place" value="還沒決定，想先聽你的建議" />還沒決定，想先聽你的建議</label>
+            </div>
+            <div class="custom-row">
+              <label for="customPlace">自行輸入國家或地區</label>
+              <input id="customPlace" type="text" maxlength="40" placeholder="例如：日本東北、紐西蘭、雲南" autocomplete="off" />
             </div>
           </fieldset>
           <fieldset>
@@ -976,14 +991,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
               <label class="pick"><input type="checkbox" name="time" value="時間很彈性" />時間很彈性</label>
               <label class="pick"><input type="checkbox" name="time" value="還沒決定" />還沒決定</label>
             </div>
+            <div class="custom-row">
+              <label for="customDate">自行輸入日期</label>
+              <input id="customDate" type="date" />
+            </div>
           </fieldset>
           <fieldset>
-            <legend><span class="step">5</span>偏好的旅行步調<span class="multi">可複選</span></legend>
+            <legend><span class="step">5</span>喜歡的旅行方式<span class="multi">可複選</span></legend>
             <div class="pick-grid">
               <label class="pick"><input type="checkbox" name="pace" value="慢遊不趕行程" checked />慢遊不趕行程</label>
               <label class="pick"><input type="checkbox" name="pace" value="健行・騎車" />健行・騎車</label>
               <label class="pick"><input type="checkbox" name="pace" value="在地美食體驗" />在地美食體驗</label>
               <label class="pick"><input type="checkbox" name="pace" value="住青旅或特色民宿" />住青旅或特色民宿</label>
+            </div>
+            <div class="custom-row">
+              <label for="customMethod">自行輸入旅行方式</label>
+              <input id="customMethod" type="text" maxlength="40" placeholder="例如：參加旅行團、自由行、單車環島" autocomplete="off" />
             </div>
           </fieldset>
           <div class="extra-row">
@@ -1000,7 +1023,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 ● 我想聊的是：想找同行夥伴
 ● 想去的地方：新竹・內灣/尖石
 ● 預計出發時間：明年二月
-● 偏好的旅行步調：慢遊不趕行程
+● 喜歡的旅行方式：慢遊不趕行程
 
 期待你的回覆，謝謝！</p>
           </div>
@@ -1199,6 +1222,9 @@ render();
   if(!builder)return;
   var nameInput=document.getElementById("senderName");
   var extraInput=document.getElementById("extraLine");
+  var customPlaceInput=document.getElementById("customPlace");
+  var customDateInput=document.getElementById("customDate");
+  var customMethodInput=document.getElementById("customMethod");
   var subjectEl=document.getElementById("letterSubject");
   var bodyEl=document.getElementById("letterBody");
   var sendLink=document.getElementById("sendLetter");
@@ -1232,20 +1258,54 @@ render();
     if(values.length<2)return join(values);
     return values.slice(0,-1).join("、")+"，也"+values[values.length-1];
   }
+  function formatCustomDate(value){
+    var parts=value.split("-");
+    if(parts.length!==3)return value;
+    return parts[0]+" 年 "+Number(parts[1])+" 月 "+Number(parts[2])+" 日";
+  }
+  function withCustom(values,custom){
+    if(custom&&values.indexOf(custom)===-1)values.push(custom);
+    return values;
+  }
   function buildLetter(){
     var name=nameInput.value.trim()||"＿＿＿";
-    var purpose=picked("purpose"),place=picked("place"),time=picked("time"),pace=picked("pace");
-    var subject=place.length===1
-      ?"想和繼武聊聊「"+place[0]+"」，尋找同行夥伴"
-      :"想和繼武聊聊旅行，尋找同行夥伴";
+    var customPlace=customPlaceInput.value.trim();
+    var customDate=customDateInput.value?formatCustomDate(customDateInput.value):"";
+    var customMethod=customMethodInput.value.trim();
+    var purpose=picked("purpose");
+    var place=withCustom(picked("place"),customPlace);
+    var time=withCustom(picked("time"),customDate);
+    var pace=withCustom(picked("pace"),customMethod);
+    var solo=purpose.indexOf("單人出發，節省旅宿")!==-1;
+    var subjectPlace=customPlace||(place.length===1?place[0]:"");
+    var subject;
+    if(solo){
+      subject=subjectPlace
+        ?"想和繼武聊聊「"+subjectPlace+"」，單人出發、尋找旅伴節省旅宿"
+        :"想和繼武聊聊旅行，單人出發、尋找旅伴節省旅宿";
+    }else{
+      subject=subjectPlace
+        ?"想和繼武聊聊「"+subjectPlace+"」，尋找同行夥伴"
+        :"想和繼武聊聊旅行，尋找同行夥伴";
+    }
     var paragraphs=[];
     paragraphs.push("繼武你好：\n我是"+name+"，在網站上看到你的旅行紀錄，想和你聯絡。");
     var bullets=[];
     if(purpose.length)bullets.push("● 我想聊的是："+join(purpose));
     if(place.length)bullets.push("● 想去的地方："+join(place));
     if(time.length)bullets.push("● 預計出發時間："+join(time));
-    if(pace.length)bullets.push("● 偏好的旅行步調："+join(pace));
+    if(pace.length)bullets.push("● 喜歡的旅行方式："+join(pace));
     if(bullets.length)paragraphs.push(bullets.join("\n"));
+    if(solo){
+      var plan="我預計";
+      if(customDate)plan+=customDate;
+      else if(time.length===1)plan+=time[0];
+      if(customPlace)plan+="前往"+customPlace;
+      else if(place.length===1)plan+="前往"+place[0];
+      if(plan==="我預計")plan+="單人出發";
+      plan+="，希望找到同樣有興趣的旅伴。由於單人報名需補房差，若行程合適、彼此相處融洽，歡迎討論同房安排，一起節省住宿費用。";
+      paragraphs.push(plan);
+    }
     var extra=extraInput.value.trim();
     if(extra)paragraphs.push(/[。！？]$/.test(extra)?extra:extra+"。");
     paragraphs.push("期待你的回覆，謝謝！");
@@ -1267,6 +1327,9 @@ render();
   builder.addEventListener("change",buildLetter);
   nameInput.addEventListener("input",function(){nameInput.removeAttribute("aria-invalid");buildLetter();});
   extraInput.addEventListener("input",buildLetter);
+  customPlaceInput.addEventListener("input",buildLetter);
+  customDateInput.addEventListener("input",buildLetter);
+  customMethodInput.addEventListener("input",buildLetter);
   copyBtn.addEventListener("click",function(){
     if(!requireName())return;
     var letter=buildLetter();
@@ -1294,10 +1357,13 @@ render();
     builder.querySelectorAll('input[type="checkbox"]').forEach(function(box){box.checked=box.defaultChecked;});
     nameInput.value=nameInput.defaultValue;
     extraInput.value=extraInput.defaultValue;
+    customPlaceInput.value=customPlaceInput.defaultValue;
+    customDateInput.value=customDateInput.defaultValue;
+    customMethodInput.value=customMethodInput.defaultValue;
     buildLetter();
     /* 明確回饋，避免已是範例狀態時點了看起來像沒反應 */
     resetBtn.textContent="已回到範例勾選 ✓";
-    copyNote.textContent="已回到範例勾選：勾選已恢復預設，名字與補充句保持空白，填上你的名字就能寄出。";
+    copyNote.textContent="已回到範例勾選：勾選已恢復預設，名字、自填欄位與補充句保持空白，填上你的名字就能寄出。";
     clearTimeout(resetTimer);
     resetTimer=setTimeout(function(){
       resetBtn.textContent="回到範例勾選";
