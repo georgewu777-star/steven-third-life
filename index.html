@@ -224,7 +224,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .source-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media (max-width:860px){.route-grid,.source-grid{grid-template-columns:1fr}.media-grid{grid-template-columns:1fr}.media-card img{height:240px}}
 /* contact + launch checklist */
-.contact-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;align-items:stretch}
+.contact-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;align-items:stretch;margin-top:18px}
 .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
 .contact-card h3{margin:0 0 10px}
 .contact-card p{color:var(--muted);margin:0 0 14px}
@@ -241,6 +241,7 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .msg-actions{margin-top:16px}
 .msg-actions .btn{padding:10px 20px}
 .msg-note{font-size:.88rem;margin:10px 0 0!important}
+.msg-note:empty{display:none}
 /* checkbox letter builder */
 .letter-builder{margin-top:18px}
 .builder-intro{color:var(--ink)!important;background:var(--teal-soft);border-radius:12px;padding:14px 16px;margin:0 0 6px!important}
@@ -944,7 +945,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
   <section id="contact">
     <h2>聯絡<span class="accent">交流</span></h2>
-    <p class="lede">勾選幾個選項就能自動產生一封信，也歡迎直接加 LINE 聊聊。第一次聯絡不必想得太完整，只要簡單介紹自己，並分享想聊的方向就好。</p>
     <div class="contact-grid">
       <div class="contact-card">
         <h3>Email｜旅行交流</h3>
@@ -1037,7 +1037,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
             <a class="btn btn-solid" id="sendLetter" href="mailto:jychou7@hotmail.com">用這封信寄出</a>
             <button class="btn btn-ghost" id="copyLetter" type="button">複製信件（貼到 LINE）</button>
             <button class="reset-letter" id="resetLetter" type="button">回到範例勾選</button>
-            <p class="msg-note" id="copyNote" aria-live="polite">點「用這封信寄出」會開啟你的郵件 App，主旨與內文都已填好，按寄出即可；想用 LINE 傳，就先複製信件，再貼到 LINE。</p>
+            <p class="msg-note" id="copyNote" aria-live="polite"></p>
           </div>
         </div>
       </div>
