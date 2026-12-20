@@ -459,6 +459,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .anchor-alias{scroll-margin-top:64px}
 }
 @media (max-width:480px){.core-dirs,.xs-photos{grid-template-columns:1fr}.xs-photos figure,.xs-photos figure:nth-child(4),.xs-photos figure:nth-child(5),.xs-photos figure:nth-child(6),.xs-photos figure:nth-child(7){grid-column:span 1}}
+
+/* 2026-12-20 全頁對齊一致性：同排卡片等高、底部連結靠底水平對齊（純版面，不改內容） */
+/* 健康生活三卡、登山健行精選：改 flex 直欄，內文撐開、連結靠底 */
+.health-card,.route{display:flex;flex-direction:column;height:100%}
+.health-card p,.route p{flex:1}
+.health-card a,.route a{margin-top:auto;padding:6px 0}
+/* 與旅行篇章卡片統一標題/內文間距節奏 */
+.health-card h3{margin:0 0 8px}
+.health-card p{margin:0 0 14px}
+.route h3{margin:6px 0 8px}
+.route p{margin:0 0 14px}
+/* 相片精選：說明文字長短不一，連結一律靠底對齊 */
+.media-card figcaption{display:flex;flex-direction:column}
+.media-card figcaption a{margin-top:auto;padding-top:8px}
+/* 旅伴四卡：等高，CTA 連結靠底 */
+.process li{display:flex;flex-direction:column}
+.process-cta a{display:flex;flex-direction:column}
+.process-cta .go{margin-top:auto;padding-top:8px}
+/* 香山相片牆：同排等高、圖說起始位置一致 */
+.xs-photos figure{display:flex;flex-direction:column}
+.xs-photos figcaption{flex:1}
+/* 已靠底的卡片再補 margin-top:auto，內文缺段時連結仍貼底 */
+.chapter a,.entry a{margin-top:auto}
+/* 標題斷行均衡、內文避免孤字，閱讀更順 */
+h1,h2,h3,.brand-core .core-main,.xiangshan .xs-slogan{text-wrap:balance}
+p{text-wrap:pretty}
 </style>
 </head>
 <body>
