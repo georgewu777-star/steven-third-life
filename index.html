@@ -395,7 +395,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .xs-line{display:flex;align-items:center;gap:0;margin:16px 2px 4px}
 .xs-line i{flex:none;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--rust)}
 .xs-line b{flex:1;height:3px;background:var(--gold-bright);border-radius:999px}
-.xs-coop{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.xs-route .xs-stops{flex:none;margin-top:12px;color:var(--teal);font-weight:700;font-size:.9rem;line-height:1.7}
+.xs-coop{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.xs-event a,.xs-coop a{color:var(--beige);font-weight:700}
 .xs-coop article{border:1px solid rgba(233,226,211,.45);border-radius:16px;padding:18px 20px}
 .xs-coop h3{margin:0 0 6px;font-size:1.08rem;color:#fff}
 .xs-coop p{margin:0;color:#d9e2d8;font-size:.93rem}
@@ -631,27 +633,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     <p class="xs-label">地方文化旅行專案</p>
     <h2>香山鐵道小旅行</h2>
     <p class="xs-slogan">搭火車來香山，走讀地方故事，感受海岸風情。</p>
-    <p class="xs-intro">這是我正在發展的地方文化與深度旅遊專案：以香山車站為起點，結合鐵道、聚落與海岸，用步行與單車慢慢走讀這片土地。三條路線都已實地規劃，歡迎有興趣的朋友、企業團體與學校來洽詢交流。</p>
+    <p class="xs-intro">這是我正在發展的地方文化與深度旅遊專案：以香山車站為起點，結合鐵道、聚落與海岸，用步行與單車慢慢走讀這片土地。三條路線都已實地規劃，目前試營運，歡迎有興趣的朋友填寫 Google 表單報名，一起慢慢走讀香山。</p>
     <div class="xs-routes">
       <article class="xs-route">
         <span class="xs-kind">北線</span>
-        <h3>三姓橋至香山</h3>
+        <h3>香山－三姓橋</h3>
         <p class="xs-meta"><span>實測約 7.1 公里</span><span>步行＋單車</span></p>
-        <p>沿著鐵道與沿線聚落前行，認識鐵道、車站與聚落的故事，看火車與生活如何交織。</p>
+        <p>從香山火車站出發，走進老聚落與海岸濕地，最後抵達三姓橋——鐵道、信仰與潮間帶交織的一段路。</p>
+        <p class="xs-stops">香山火車站 → 香山天后宮 → 朝山曬船橋 → 香山濕地賞蟹步道 → 三姓橋</p>
         <div class="xs-line" aria-hidden="true"><i></i><b></b><i></i><b></b><i></i></div>
       </article>
       <article class="xs-route">
         <span class="xs-kind">南線</span>
-        <h3>香山海岸與地方文化</h3>
+        <h3>香山－香山蟹田</h3>
         <p class="xs-meta"><span>實測約 7.1 公里</span><span>步行＋單車體驗</span></p>
-        <p>藍天橋、白雲橋、南港賞鳥公園、鹽港溪、長興街，一路走回香山車站——海岸、溪流與老街的地方文化之旅。</p>
+        <p>以香山蟹田為主題，沿著海岸與溪流慢慢走，串起橋、賞鳥公園與老街，看蟹田如何與地方生活連成一片風景。</p>
+        <p class="xs-stops">藍天橋 → 白雲橋 → 南港賞鳥公園 → 鹽港溪 → 長興街 → 香山車站</p>
         <div class="xs-line" aria-hidden="true"><i></i><b></b><i></i><b></b><i></i></div>
       </article>
       <article class="xs-route">
         <span class="xs-kind">海岸漫騎</span>
-        <h3>香山至南寮</h3>
+        <h3>海山漁港－南寮漁港</h3>
         <p class="xs-meta"><span>約 17 公里</span><span>單車旅行</span></p>
-        <p>海山漁港、香山濕地、南寮漁港，沿著海岸線漫騎，吹海風、看濕地與漁港風情。</p>
+        <p>從海山漁港出發，沿著海岸線漫騎，經過香山濕地，一路騎到南寮漁港，吹海風、看濕地與漁港風情。</p>
+        <p class="xs-stops">海山漁港 → 香山濕地 → 南寮漁港</p>
         <div class="xs-line" aria-hidden="true"><i></i><b></b><i></i><b></b><i></i></div>
       </article>
     </div>
@@ -687,19 +692,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     </div>
     <div class="xs-event">
       <p class="xs-event-date">2026/12/27（日）14:30 香山鐵道小旅行</p>
-      <p>參加方式：填寫 Google 表單報名，名額與集合細節以表單說明為準。</p>
+      <p>目前試營運，參加方式以 <a href="https://forms.gle/WN2r1J97Ymx21qCp8" target="_blank" rel="noopener">Google 表單報名</a>為主。</p>
     </div>
     <div class="xs-coop">
       <article><h3>地方鐵道與文化故事</h3><p>從車站、鐵道到沿線聚落與海岸，邊走邊聽地方的故事。</p></article>
-      <article><h3>活動資訊</h3><p>2026/12/27（日）14:30 香山鐵道小旅行，參加方式為填寫 Google 表單報名。</p></article>
-      <article><h3>企業團體合作</h3><p>員工旅遊、團隊活動或地方走讀，歡迎企業團體洽談合作。</p></article>
-      <article><h3>學校戶外教育合作</h3><p>結合鐵道、濕地與地方文化，歡迎學校戶外教育洽談合作。</p></article>
+      <article><h3>活動資訊</h3><p>2026/12/27（日）14:30 香山鐵道小旅行，參加方式：填寫 <a href="https://forms.gle/WN2r1J97Ymx21qCp8" target="_blank" rel="noopener">Google 表單</a>報名。</p></article>
+      <article><h3>目前試營運</h3><p>目前先試營運，報名以 Google 表單為主。想參加的朋友請先填寫表單，有問題也歡迎用 Email 或 LINE 聊聊。</p></article>
     </div>
     <div class="xs-actions">
-      <a class="btn btn-rust" href="https://docs.google.com/forms/d/16IT292Q-2YKIYgcDNOaBO-Atnwm8-gTy1jWp7uXv278/viewform" target="_blank" rel="noopener">填寫報名表單</a>
+      <a class="btn btn-rust" href="https://forms.gle/WN2r1J97Ymx21qCp8" target="_blank" rel="noopener">填寫 Google 表單報名</a>
       <a class="btn btn-beige" href="mailto:jychou7@hotmail.com?subject=%E9%A6%99%E5%B1%B1%E9%90%B5%E9%81%93%E5%B0%8F%E6%97%85%E8%A1%8C%E6%B4%BD%E8%A9%A2">洽詢香山鐵道小旅行</a>
       <a class="btn btn-beige" href="https://line.me/ti/p/YgUJk9x8AU" target="_blank" rel="noopener">加 LINE 聊聊</a>
-      <p>個人、企業團體與學校都歡迎，先聊聊需求與步調。</p>
+      <p>目前試營運，報名以 Google 表單為主；也可以先聊聊需求與步調。</p>
     </div>
   </section>
 
