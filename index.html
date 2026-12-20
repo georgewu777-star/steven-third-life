@@ -270,6 +270,9 @@ footer .serif{color:var(--ink);font-size:1.15rem;font-weight:700}
 .custom-row label{font-weight:700;color:var(--teal);font-size:.92rem}
 .custom-row input{font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;flex:1 1 220px;min-width:0;min-height:44px}
 .custom-row input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.custom-row:has(input[type="date"])>label:first-child{flex-basis:100%}
+.custom-row input[type="date"]{flex:1 1 150px}
+.custom-row input[type="number"]{flex:0 1 84px}
 .letter-preview{margin-top:20px}
 .letter-preview .msg-body{white-space:pre-line}
 .letter-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -962,7 +965,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
               <label class="pick"><input type="checkbox" name="purpose" value="第三人生同好" />第三人生同好</label>
               <label class="pick"><input type="checkbox" name="purpose" value="單人出發，節省旅宿" />單人出發，節省旅宿</label>
             </div>
-            <p class="pick-hint">例如：「預計明年 3/29 參加日本東北賞櫻團，希望找到同樣有興趣的旅伴。由於單人報名需補房差，若行程合適、彼此相處融洽，歡迎討論同房安排，一起節省住宿費用。」勾選後，信件會依你填的地方與時間自動帶入這段說明。</p>
           </fieldset>
           <fieldset>
             <legend><span class="step">3</span>想去的地方<span class="multi">可複選</span></legend>
@@ -994,6 +996,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
             <div class="custom-row">
               <label for="customDate">自行輸入日期</label>
               <input id="customDate" type="date" />
+              <label for="customDays">天數</label>
+              <input id="customDays" type="number" min="1" max="365" step="1" inputmode="numeric" placeholder="例：7" />
             </div>
           </fieldset>
           <fieldset>
@@ -1224,6 +1228,7 @@ render();
   var extraInput=document.getElementById("extraLine");
   var customPlaceInput=document.getElementById("customPlace");
   var customDateInput=document.getElementById("customDate");
+  var customDaysInput=document.getElementById("customDays");
   var customMethodInput=document.getElementById("customMethod");
   var subjectEl=document.getElementById("letterSubject");
   var bodyEl=document.getElementById("letterBody");
@@ -1271,10 +1276,16 @@ render();
     var name=nameInput.value.trim()||"＿＿＿";
     var customPlace=customPlaceInput.value.trim();
     var customDate=customDateInput.value?formatCustomDate(customDateInput.value):"";
+    var daysNum=parseInt(customDaysInput.value,10);
+    var customDays=daysNum>0?daysNum:0;
+    var dateLabel="";
+    if(customDate&&customDays)dateLabel=customDate+"出發，約 "+customDays+" 天";
+    else if(customDate)dateLabel=customDate;
+    else if(customDays)dateLabel="約 "+customDays+" 天";
     var customMethod=customMethodInput.value.trim();
     var purpose=picked("purpose");
     var place=withCustom(picked("place"),customPlace);
-    var time=withCustom(picked("time"),customDate);
+    var time=withCustom(picked("time"),dateLabel);
     var pace=withCustom(picked("pace"),customMethod);
     var solo=purpose.indexOf("單人出發，節省旅宿")!==-1;
     var subjectPlace=customPlace||(place.length===1?place[0]:"");
@@ -1297,14 +1308,13 @@ render();
     if(pace.length)bullets.push("● 喜歡的旅行方式："+join(pace));
     if(bullets.length)paragraphs.push(bullets.join("\n"));
     if(solo){
-      var plan="我預計";
-      if(customDate)plan+=customDate;
-      else if(time.length===1)plan+=time[0];
-      if(customPlace)plan+="前往"+customPlace;
-      else if(place.length===1)plan+="前往"+place[0];
-      if(plan==="我預計")plan+="單人出發";
-      plan+="，希望找到同樣有興趣的旅伴。由於單人報名需補房差，若行程合適、彼此相處融洽，歡迎討論同房安排，一起節省住宿費用。";
-      paragraphs.push(plan);
+      var planParts=[];
+      if(dateLabel)planParts.push(dateLabel);
+      else if(time.length===1)planParts.push(time[0]);
+      if(customPlace)planParts.push("前往"+customPlace);
+      else if(place.length===1)planParts.push("前往"+place[0]);
+      if(!planParts.length)planParts.push("單人出發");
+      paragraphs.push("我預計"+planParts.join("，")+"，希望找到同樣有興趣的旅伴。由於單人報名需補房差，若行程合適、彼此相處融洽，歡迎討論同房安排，一起節省住宿費用。");
     }
     var extra=extraInput.value.trim();
     if(extra)paragraphs.push(/[。！？]$/.test(extra)?extra:extra+"。");
@@ -1329,6 +1339,7 @@ render();
   extraInput.addEventListener("input",buildLetter);
   customPlaceInput.addEventListener("input",buildLetter);
   customDateInput.addEventListener("input",buildLetter);
+  customDaysInput.addEventListener("input",buildLetter);
   customMethodInput.addEventListener("input",buildLetter);
   copyBtn.addEventListener("click",function(){
     if(!requireName())return;
@@ -1359,6 +1370,7 @@ render();
     extraInput.value=extraInput.defaultValue;
     customPlaceInput.value=customPlaceInput.defaultValue;
     customDateInput.value=customDateInput.defaultValue;
+    customDaysInput.value=customDaysInput.defaultValue;
     customMethodInput.value=customMethodInput.defaultValue;
     buildLetter();
     /* 明確回饋，避免已是範例狀態時點了看起來像沒反應 */
