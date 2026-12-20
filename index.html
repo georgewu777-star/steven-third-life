@@ -385,13 +385,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .xiangshan h2::after{background:var(--gold-bright)}
 .xiangshan .xs-slogan{font-family:"Noto Serif TC",serif;font-size:clamp(1.05rem,2.2vw,1.3rem);font-weight:700;color:var(--beige);margin:0 0 12px}
 .xiangshan .xs-intro{color:#d9e2d8;max-width:46em;margin:0 0 26px}
-.xs-routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.xs-route{background:#fff;color:var(--ink);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.xs-routes{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto auto 1fr auto auto;gap:14px}
+.xs-route{background:#fff;color:var(--ink);border-radius:18px;padding:22px;display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0}
 .xs-route .xs-kind{color:var(--rust);font-weight:900;font-size:.86rem;letter-spacing:.1em}
-.xs-route h3{margin:4px 0 8px;font-size:1.28rem}
-.xs-route .xs-meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.xs-route .xs-meta span{background:var(--beige);color:var(--teal);border-radius:999px;padding:2px 11px;font-size:.85rem;font-weight:700}
-.xs-route p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.xs-route h3{margin:4px 0 8px;font-size:1.28rem;white-space:nowrap}
+.xs-route .xs-meta{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;margin:0 0 12px}
+.xs-route .xs-meta span{display:inline-flex;align-items:center;flex:none;height:30px;background:var(--beige);color:var(--teal);border-radius:999px;padding:0 10px;font-size:.8rem;font-weight:700;line-height:1;white-space:nowrap}
+.xs-route p{margin:0;color:var(--muted);font-size:.95rem}
 .xs-line{display:flex;align-items:center;gap:0;margin:16px 2px 4px}
 .xs-line i{flex:none;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--rust)}
 .xs-line b{flex:1;height:3px;background:var(--gold-bright);border-radius:999px}
@@ -435,6 +435,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .core-dirs{grid-template-columns:1fr 1fr}
   .xiangshan{padding:30px 22px 26px}
   .xs-routes,.xs-coop,.health-grid,.footer-grid{grid-template-columns:1fr}
+  .xs-routes{grid-template-rows:none}
+  .xs-route{display:flex;flex-direction:column;grid-row:auto}
   .xs-photos{grid-template-columns:1fr 1fr}
   .xs-photos figure,.xs-photos figure:nth-child(4),.xs-photos figure:nth-child(5),.xs-photos figure:nth-child(6){grid-column:span 1}
   .xs-photos figure:nth-child(7){grid-column:span 2}
@@ -646,7 +648,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <article class="xs-route">
         <span class="xs-kind">南線</span>
         <h3>香山－香山蟹田</h3>
-        <p class="xs-meta"><span>實測約 7.1 公里</span><span>步行＋單車體驗</span></p>
+        <p class="xs-meta"><span>實測約 12.1 公里</span><span>步行＋單車</span></p>
         <p>以香山蟹田為主題，沿著海岸與溪流慢慢走，串起橋、賞鳥公園與老街，看蟹田如何與地方生活連成一片風景。</p>
         <p class="xs-stops">藍天橋 → 白雲橋 → 南港賞鳥公園 → 鹽港溪 → 長興街 → 香山車站</p>
         <div class="xs-line" aria-hidden="true"><i></i><b></b><i></i><b></b><i></i></div>
@@ -654,7 +656,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <article class="xs-route">
         <span class="xs-kind">海岸漫騎</span>
         <h3>海山漁港－南寮漁港</h3>
-        <p class="xs-meta"><span>約 17 公里</span><span>單車旅行</span></p>
+        <p class="xs-meta"><span>實測約 18.8 公里</span><span>單車旅行</span></p>
         <p>從海山漁港出發，沿著海岸線漫騎，經過香山濕地，一路騎到南寮漁港，吹海風、看濕地與漁港風情。</p>
         <p class="xs-stops">海山漁港 → 香山濕地 → 南寮漁港</p>
         <div class="xs-line" aria-hidden="true"><i></i><b></b><i></i><b></b><i></i></div>
